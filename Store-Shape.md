@@ -21,13 +21,23 @@ store = {
 
 
      reviews: {
+          userReviews:{
           [reviewId]:{
                reviewData,
                user:{
                     userData,
                },
-               reviewImages: [imageData],
-          },  
+               Product: {
+               productData
+           },
+          },
+         productReviews:{
+          [reviewId]:{
+               reviewData,
+               user:{
+                    userData,
+               },             
+          },    
      },
 
      session:{
