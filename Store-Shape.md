@@ -22,24 +22,24 @@ store = {
 
      reviews: {
           userReviews:{
-          Reviews:{
-               reviewData,
-             
-               Product: {
-               productData
-           },
-           user:{
-                    userData,
-               },
-          },
-         productReviews:{
-          Reviews:[
-               reviewData,
-               user:{
-                    userData,
-               },             
-            ],    
-     },
+                   Reviews:[
+                      reviewData,
+                      Product: {
+                          productData
+                               } 
+                            ],
+                    user:{
+                          userData,
+                         },
+                       },
+          productReviews:{
+                   Reviews:[
+                      reviewData,
+                      user:{
+                          userData,
+                           },           
+                           ],    
+                        },
 
      session:{
           user:{
