@@ -63,7 +63,9 @@ store = {
           user: {
             userData
           },
-          [productId]: {
+          userFavorites: {
+            [productId]: {
                productData
+            }
           }
      }
