@@ -35,9 +35,9 @@ store = {
           productReviews:{
                    Reviews:[
                       reviewData,
-                      user:{
-                          userData,
-                           },           
+                      user:  {
+                             userData,
+                             },           
                            ],    
                         },
               }
