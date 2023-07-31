@@ -59,11 +59,11 @@ store = {
            },
       },
 
-     favorites:{
-          user:{
-               [productId]:{
-                    productData,
-                    productImages: [imageData],
-                    }
+     favorites: {
+          user: {
+            userData
           },
+          [productId]: {
+               productData
+          }
      }
