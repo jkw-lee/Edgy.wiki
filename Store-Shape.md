@@ -40,7 +40,7 @@ store = {
                            },           
                            ],    
                         },
-
+              }
      session:{
           user:{
                [userId]:{
