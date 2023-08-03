@@ -22,13 +22,14 @@ store = {
 
      reviews: {
           userReviews:{
-                   Reviews:[
+                   Reviews:{[
                       reviewData,
+                            ]
                       Product: {
                           productData
                                } 
                             ],
-                    user:{
+                    User:{
                           userData,
                          },
                        },
