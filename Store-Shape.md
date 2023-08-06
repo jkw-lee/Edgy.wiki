@@ -2,73 +2,67 @@
 
 ```js
 store = {
-     products: {
-          [productId]:{
-               productData
-          },
-     userProducts: {
-          [userId]:{
-              productData
-          },
-     singleProduct: {
-          productData,
-          productImages: [imagesData],
-          seller:{
-               sellerData,
-          },
-       },
+    Products: {
+        products: {},
+        userProducts: {},
+        singleProduct: { Reviews: {}, Seller: {}, ProductImages: [] },
+        search: {},
+    },
+
+    Reviews: {
+        userReviews: {
+            Reviews: {
+                [reviewId]: {
+                    reviewData
+                }
+            },
+            User: {
+                userData
+            }
+        },
+        productReviews: {
+            Reviews: {
+                [reviewId]: {
+                    User: {
+                        userData
+                    },
+                    reviewData
+                }
+            }
+        },
     },
 
 
-     reviews: {
-          userReviews:{
-                   Reviews:{[
-                      reviewData,
-                            ]
-                      Product: {
-                          productData
-                               } 
-                            ],
-                    User:{
-                          userData,
-                         },
-                       },
-          productReviews:{
-                   Reviews:[
-                      reviewData,
-                      user:  {
-                             userData,
-                             },           
-                           ],    
-                        },
-              }
-     session:{
-          user:{
-               [userId]:{
-                    userData,
-               },
-          },
-      },
-
-     shoppingCart:{
-          user:{
-               [productId]:{
-                    productData,
-                    productImages: [imageData],
-                    }
-           seller:{
-               sellerData
-           },
-      },
-
-     favorites: {
-          user: {
-            userData
-          },
-          userFavorites: {
+    ShoppingCart: {
+        userCart: {
             [productId]: {
-               productData
-               seller: { sellerUserData }
+                Product: {
+                    productData
+                }
             }
-          }
-     }
+        }
+    },
+
+    session: {
+        user: {
+            [userId]: {
+                userData,
+            },
+        },
+    },
+
+    Favorites: {
+        user: {
+            userData
+        },
+        userFavorites: {
+            [productId]: {
+                productData,
+                "Seller": {
+                    sellerData
+                },
+            },
+        },
+    }
+
+}
